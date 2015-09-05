@@ -47,10 +47,11 @@ PARTE B: se imagina que se sube la masa con la palma de la mano a lo largo de la
  
 Con el juego de masas que se dio en el laboratorio se realizo una grafica tomando diferentes valores de *m* y midiendo la deformación:
 
- m/g	     0	   50	    55	    60	    65	    70	    75
 ----------------------------------------------------------------
- y/cm	     0	   4,7	    5,3	    5,7	    6,1	    6,6	    7
-
+ m/g	 |    0	  | 50	  |  55	 |   60	|   65	|    70	 |   75
+----------------------------------------------------------------
+ y/cm	 |    0	  | 4,7	  |  5,3 |  5,7	|  6,1	|   6,6	 |   7
+----------------------------------------------------------------
 
 
               

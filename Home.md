@@ -1,8 +1,6 @@
-#PROYECTO EN JUPYTER
+*Hola mi nombre es Laura Alejandra Tíjaro Aguilar y este es mi primer proyecto en jupyter*
 
-##*Hola mi nombre es Laura Alejandra Tíjaro Aguilar y este es mi primer proyecto en jupyter*
-
-###**FISICA I LABORATORIO N° 1: MEDICION E INCERTIDUMBRE**
+##**FISICA I LABORATORIO N° 1: MEDICION E INCERTIDUMBRE**
 
 ####**Objetivo**: 
 Medir la constante de elasticidad de un resorte por dos métodos: El método de la deformación (MD) y el método de movimiento armónico simple (MMAS).
@@ -58,6 +56,7 @@ Con el juego de masas que se dio en el laboratorio se realizo una grafica tomand
 ---------------------------------------------------------------
  y/cm	 |    0	  | 4,7	  |  5,3 |  5,7	|  6,1	|   6,6	 |   7
 ---------------------------------------------------------------
+
 
 
               

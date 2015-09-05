@@ -20,10 +20,11 @@ El MD consiste en aplicar una fuerza sobre un resorte y medir la deformación qu
 
 Diagrama de las fuerzas que actúan sobre la masa m:
 
- ![ Diagrama de fuerzas](http://ce.azc.uam.mx/profesores/navarrete/fuerza/Teoria/teoria2_archivos/image022.gif)                            
+ ![ Diagrama de fuerzas](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Spring-mass2.svg/250px-Spring-mass2.svg.png)                            
 
                                                                                         
-Ecuación de equilibrio en forma vectorial: ∑ F = FR + Fg = 0
+Ecuación de equilibrio en forma vectorial:
+ ![ Diagrama de fuerzas](https://upload.wikimedia.org/math/e/6/0/e60817ba4f94f0a4fb2a87e848c7b29f.png) 
 
 Expresión para la constante de elasticidad del resorte K:
  
@@ -32,7 +33,7 @@ Expresión para la constante de elasticidad del resorte K:
 
 PARTE B: se imagina que se sube la masa con la palma de la mano a lo largo de la vertical con una distancia menor o igual a 1.0 cm y se suelta, de modo que la masa comienza a oscilar, el tiempo t para 10 oscilaciones está dado por la expresión: 
 
-!(https://upload.wikimedia.org/math/5/c/4/5c4aad4f4074c45399c41fcb6a6cf957.png)
+![expresión](https://upload.wikimedia.org/math/5/c/4/5c4aad4f4074c45399c41fcb6a6cf957.png)
               
 La anterior expresión se puede obtener así.
 

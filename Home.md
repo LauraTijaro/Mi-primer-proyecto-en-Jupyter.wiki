@@ -4,14 +4,22 @@ LABORATORIO N° 1: MEDICION E INCERTIDUMBRE**
 **Objetivo**: Medir la constante de elasticidad de un resorte por dos métodos: El método de la deformación (MD) y el método de movimiento armónico simple (MMAS).
 
 **Materiales**: 
-*Prensa
-*Varilla
-*Gancho con nuez
-*Resorte helicoidal 
-*Juego de 8 masas
-*Contador digital
-*Foto compuerta
-*Cable de 6 polos 
+
+ -Prensa
+
+ -Varilla
+
+ -Gancho con nuez
+
+ -Resorte helicoidal 
+
+ -Juego de 8 masas
+
+ -Contador digital
+
+ -Foto compuerta
+
+ -Cable de 6 polos 
 
 **Procedimiento**:
 

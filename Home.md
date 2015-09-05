@@ -15,30 +15,25 @@ LABORATORIO N° 1: MEDICION E INCERTIDUMBRE**
 
 **Procedimiento**:
 
-	- PARTE A: método de la  deformación 	
+PARTE A: método de la  deformación 	
 El MD consiste en aplicar una fuerza sobre un resorte y medir la deformación que experimenta el resorte. Se tiene un bloque de masa m suspendida por medio de un resorte, el resorte se estira a cierta distancia y. De tal manera que la masa siempre está en equilibrio.
+
 Diagrama de las fuerzas que actúan sobre la masa m:
 
+ ![ Diagrama de fuerzas](http://ce.azc.uam.mx/profesores/navarrete/fuerza/Teoria/teoria2_archivos/image022.gif)                            
 
-  ![ Diagrama de fuerzas](http://ce.azc.uam.mx/profesores/navarrete/fuerza/Teoria/teoria2_archivos/image022.gif)                            
-
-FR = -K ΔY                      
-                                                                                
-                                                                            F= -k ∆Y = mg
-                                Fg = mg
-
-
+                                                                                        
 Ecuación de equilibrio en forma vectorial: ∑ F = FR + Fg = 0
 
 Expresión para la constante de elasticidad del resorte K:
+ 
+![constante de elasticidad](https://ertipodematematicas.files.wordpress.com/2013/09/ep2.png?w=549)
 
-K=F/∆Y
 
-	- PARTE B: se imagina que se sube la masa con la palma de la mano a lo largo de la vertical con una distancia menor o igual a 1.0 cm y se suelta, de modo que la masa comienza a oscilar, el tiempo t para 10 oscilaciones está dado por la expresión: 
+PARTE B: se imagina que se sube la masa con la palma de la mano a lo largo de la vertical con una distancia menor o igual a 1.0 cm y se suelta, de modo que la masa comienza a oscilar, el tiempo t para 10 oscilaciones está dado por la expresión: 
 
-t=20π√(m/k)
-              (1)
-
+!(https://upload.wikimedia.org/math/5/c/4/5c4aad4f4074c45399c41fcb6a6cf957.png)
+              
 La anterior expresión se puede obtener así.
 
 Para todo movimiento oscilatorio: t=2π/ω   donde ω es la frecuencia angular (velocidad de rotación) y ω2 = k/m  o ω = √(k/m) .

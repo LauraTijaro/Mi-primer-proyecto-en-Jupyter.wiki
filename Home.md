@@ -40,19 +40,20 @@ Expresión para la constante de elasticidad del resorte *K*:
 ![constante de elasticidad](https://ertipodematematicas.files.wordpress.com/2013/09/ep2.png?w=549)
 
 
-#### PARTE B: se imagina que se sube la masa con la palma de la mano a lo largo de la vertical con una distancia menor o igual a 1.0 cm y se suelta, de modo que la masa comienza a oscilar, el tiempo *t* para 10 oscilaciones está dado por la expresión: 
+#### PARTE B: 
+se imagina que se sube la masa con la palma de la mano a lo largo de la vertical con una distancia menor o igual a 1.0 cm y se suelta, de modo que la masa comienza a oscilar, el tiempo *t* para 10 oscilaciones está dado por la expresión: 
 
 ![expresión](https://upload.wikimedia.org/math/5/c/4/5c4aad4f4074c45399c41fcb6a6cf957.png)
 
-**Procedimiento en el laboratorio**
+##**Procedimiento en el laboratorio**
  
 Con el juego de masas que se dio en el laboratorio se realizo una grafica tomando diferentes valores de *m* y midiendo la deformación:
 
-----------------------------------------------------------------
+**---------------------------------------------------------------**
  m/g	 |    0	  | 50	  |  55	 |   60	|   65	|    70	 |   75
-----------------------------------------------------------------
+**---------------------------------------------------------------**
  y/cm	 |    0	  | 4,7	  |  5,3 |  5,7	|  6,1	|   6,6	 |   7
-----------------------------------------------------------------
+**---------------------------------------------------------------**
 
 
               
